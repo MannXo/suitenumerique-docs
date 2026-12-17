@@ -3,6 +3,15 @@ entries:
   docs:
   - apiVersion: v2
     appVersion: latest
+    created: "2026-12-17T20:52:10.807845707Z"
+    digest: d16544cc2882fbaaf2d49cef6a0811b98e3e513e5efed921d0eafc8deb8df952
+    name: docs
+    type: application
+    urls:
+    - https://MannXo.github.io/suitenumerique-docs/docs-6.2.0.tgz
+    version: 6.2.0
+  - apiVersion: v2
+    appVersion: latest
     created: "2026-12-04T08:01:56.104033937Z"
     digest: 3393764c01bef9cf877207b38d7fd52c05808d374269f0ce5e09217e305584d6
     name: docs
@@ -712,4 +721,4 @@ entries:
     urls:
     - https://suitenumerique.github.io/docs/docs-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-04T08:01:56.100421653Z"
+generated: "2026-12-17T20:52:10.803740507Z"
